@@ -4,8 +4,7 @@
 
 The wiki will serve as a resource for any additional documentation beyond what is available in the repository (e.g. Presentations)
 
-## List of pages
+### Pages
 
-The list of pages will be below:
+[[List of presentations|Presentations]] : The list of presentation delivered on behalf of the WRA model 
 
-- Presentation
