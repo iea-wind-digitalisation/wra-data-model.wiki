@@ -1,3 +1,3 @@
-- [Home](https://github.com/IEA-Task-43/digital_wra_data_standard/wiki)
-   - [Task 43 WRA Data Model - An introduction](https://github.com/IEA-Task-43/digital_wra_data_standard/wiki/Task-43-WRA-Data-Model---An-introduction)
-- [List of Presentations](https://github.com/IEA-Task-43/digital_wra_data_standard/wiki/Presentations)
+- [[Home|Home]]
+   - [[Task 43 WRA Data Model - An introduction|Task-43-WRA-Data-Model---An-introduction]]
+- [[List of Presentations|Presentations]]
