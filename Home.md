@@ -1,9 +1,10 @@
-# IEA Task 43 Digital Wind Resource Assessment
+<br>
 
-The mission of the IEA Task 43 Work Package 4 is:
-> Our mission is to make the energy yield assessment process more efficient, transparent and reproducible through digitizing and automation.
+# IEA Task 43 - Digital Wind Resource Assessment
 
-A result of this is the WRA Data Model which digitally represents how a met mast is installed and configured and tracks all the configuration changes over time. 
+**Our mission is to make the energy yield assessment process more efficient, transparent and reproducible through digitizing and automation.**
+
+We have developed the WRA Data Model which digitally represents how a met mast is installed and configured and tracks all the configuration changes over time. 
 
 ## Introduction
 
