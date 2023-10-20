@@ -22,4 +22,4 @@ As a requirement resulting from the development of the _WRA Data Model_, a [[Dig
 
 ## Tutorials
 
-1. Daniel Nuno from Eolos...
+1. [2023 Workshop - Floating Lidar Demo - Daniel Nuno.ipynb](https://github.com/IEA-Task-43/digital_wra_data_standard/blob/e590563e9f6d6987c5f267055f0b542be0970f2e/tools/2023%20Workshop%20-%20Floating%20Lidar%20Demo%20-%20Daniel%20Nuno.ipynb) is a notebook that Daniel Nuno from Eolos demonstrated at the 2023 WRA Data Model workshop where this notebook shows the usefulness of the WRA Data Model, that Eolos now produce for their floating lidars, using the E06 NYSERDA floating lidar. 
